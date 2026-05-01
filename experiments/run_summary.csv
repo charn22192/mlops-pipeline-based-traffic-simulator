@@ -1,0 +1,3 @@
+run_id,timestamp,episodes,final_avg_reward,final_avg_wait,epsilon,alpha,gamma
+run_1,2026-05-01 23:50:56,100,-33.44,32.37,0.3,0.1,0.9
+run_2,2026-05-01 23:51:36,100,-38.58,37.29,0.05,0.1,0.9

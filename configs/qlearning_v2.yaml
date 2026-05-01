@@ -1,0 +1,6 @@
+run_id: run_2
+episodes: 100
+steps: 50
+alpha: 0.1
+gamma: 0.9
+epsilon: 0.05
