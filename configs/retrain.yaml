@@ -1,0 +1,8 @@
+run_id: retrain_run
+
+episodes: 50
+steps: 100
+
+alpha: 0.1
+gamma: 0.9
+epsilon: 0.05

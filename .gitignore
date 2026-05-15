@@ -1,0 +1,32 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env/
+
+# MLflow files
+mlruns/
+
+# Logs
+logs/
+
+# Models (optional)
+models/*.pkl
+
+# Experiment outputs (optional)
+experiments/*.png
+experiments/*.csv
+
+# Streamlit cache
+.streamlit/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
